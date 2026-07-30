@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Across Africa — December Across Africa 2026</title>
+<meta name="description" content="Four countries. Fourteen days. One extraordinary journey. Explore Africa, luxury experiences, and investment opportunities across the continent.">
+
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  /* ============ RESET ============ */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  img { max-width: 100%; display: block; }
+  a { text-decoration: none; color: inherit; }
+  button { font: inherit; cursor: pointer; border: none; background: none; }
+  ul { list-style: none; }
+
+  /* ============ TOKENS ============ */
+  :root{
+    --bg: #F8FAFC;
+    --bg-alt: #F4F7FB;
+    --white: #FFFFFF;
+    --primary: #5B8CFF;
+    --primary-soft: #E4EBFF;
+    --secondary: #8B5CF6;
+    --secondary-soft: #EEE7FD;
+    --gold: #F4C76B;
+    --gold-soft: #FBEBC9;
+    --ink: #081120;
+    --ink-70: rgba(8,17,32,0.7);
+    --muted: #5F6B7A;
+    --line: rgba(8,17,32,0.08);
+    --glass: rgba(255,255,255,0.55);
+    --glass-strong: rgba(255,255,255,0.75);
+    --glass-border: rgba(255,255,255,0.6);
+    --radius-xl: 32px;
+    --radius-lg: 24px;
+    --radius-md: 18px;
+    --radius-sm: 12px;
+    --shadow-soft: 0 20px 60px -25px rgba(8,17,32,0.25);
+    --shadow-hover: 0 35px 90px -30px rgba(91,140,255,0.45);
+    --ease: cubic-bezier(.16,1,.3,1);
+  }
+
+  body{
+    font-family: 'General Sans', -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,h2,h3,h4{
+    font-family: 'Clash Display', 'General Sans', sans-serif;
+    font-weight: 600;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+  }
+
+  .eyebrow{
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    font-size: 0.78rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--primary);
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .eyebrow::before{
+    content: '';
+    width: 28px; height: 1px;
+    background: var(--primary);
+    display: inline-block;
+  }
+
+  .container{
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 clamp(20px, 5vw, 64px);
+  }
+
+  /* aurora background blobs — signature atmosphere */
+  .aurora{
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    z-index: 0;
+    pointer-events: none;
+  }
+  .aurora span{
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(90px);
+    opacity: 0.5;
+    animation: drift 22s ease-in-out infinite;
+  }
+  .aurora .b1{ width: 480px; height: 480px; background: var(--primary); top: -180px; left: -120px; }
+  .aurora .b2{ width: 420px; height: 420px; background: var(--gold); bottom: -160px; right: -100px; animation-delay: -6s; }
+  .aurora .b3{ width: 360px; height: 360px; background: var(--secondary); top: 40%; left: 50%; animation-delay: -12s; opacity: 0.35; }
+
+  @keyframes drift{
+    0%, 100% { transform: translate(0,0) scale(1); }
+    33% { transform: translate(40px, -30px) scale(1.08); }
+    66% { transform: translate(-30px, 30px) scale(0.95); }
+  }
+
+  /* ============ NAV ============ */
+  .nav{
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    padding: 18px 0;
+    transition: all 0.4s var(--ease);
+  }
+  .nav.scrolled{
+    background: rgba(248,250,252,0.75);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--line);
+    padding: 12px 0;
+  }
+  .nav-inner{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .logo{
+    font-family: 'Clash Display', sans-serif;
+    font-size: 1.35rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .logo span{ color: var(--primary); }
+  .nav-links{
+    display: flex;
+    gap: 36px;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 600;
+    font-size: 0.92rem;
+  }
+  .nav-links a{
+    position: relative;
+    color: var(--ink);
+    opacity: 0.75;
+    transition: opacity 0.25s;
+  }
+  .nav-links a:hover{ opacity: 1; }
+  .nav-links a::after{
+    content:'';
+    position: absolute;
+    left: 0; bottom: -6px;
+    width: 0; height: 2px;
+    background: var(--primary);
+    transition: width 0.3s var(--ease);
+  }
+  .nav-links a:hover::after{ width: 100%; }
+
+  .nav-actions{ display:flex; align-items:center; gap: 20px; }
+
+  .btn{
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    font-size: 0.88rem;
+    padding: 13px 26px;
+    border-radius: 100px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease), background 0.3s;
+  }
+  .btn-primary{
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: #fff;
+    box-shadow: 0 15px 35px -12px rgba(91,140,255,0.55);
+  }
+  .btn-primary:hover{ transform: translateY(-3px); box-shadow: 0 20px 45px -12px rgba(91,140,255,0.65); }
+  .btn-gold{
+    background: linear-gradient(135deg, var(--gold), #eab654);
+    color: var(--ink);
+    box-shadow: 0 15px 35px -12px rgba(244,199,107,0.5);
+  }
+  .btn-gold:hover{ transform: translateY(-3px); }
+  .btn-ghost{
+    background: var(--glass);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    color: var(--ink);
+  }
+  .btn-ghost:hover{ background: var(--glass-strong); transform: translateY(-2px); }
+  .btn-outline-light{
+    border: 1.5px solid rgba(255,255,255,0.5);
+    color: #fff;
+  }
+  .btn-outline-light:hover{ background: rgba(255,255,255,0.15); }
+
+  .burger{
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    width: 26px;
+  }
+  .burger span{
+    height: 2px; width: 100%;
+    background: var(--ink);
+    border-radius: 2px;
+    transition: all 0.3s var(--ease);
+  }
+  .nav.open .burger span:nth-child(1){ transform: translateY(7px) rotate(45deg); }
+  .nav.open .burger span:nth-child(2){ opacity: 0; }
+  .nav.open .burger span:nth-child(3){ transform: translateY(-7px) rotate(-45deg); }
+
+  .mobile-panel{
+    display: none;
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    background: rgba(248,250,252,0.98);
+    backdrop-filter: blur(20px);
+    padding: 110px 28px 40px;
+    z-index: 90;
+    transform: translateY(-100%);
+    transition: transform 0.45s var(--ease);
+  }
+  .nav.open .mobile-panel{ transform: translateY(0); }
+  .mobile-panel a{
+    display: block;
+    font-family: 'Clash Display', sans-serif;
+    font-size: 1.6rem;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  /* ============ HERO SLIDER ============ */
+  .hero{
+    position: relative;
+    height: 100svh;
+    min-height: 640px;
+    overflow: hidden;
+    background: var(--ink);
+  }
+  .slide{
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 1.1s var(--ease), visibility 1.1s;
+    display: flex;
+    align-items: center;
+  }
+  .slide.active{ opacity: 1; visibility: visible; z-index: 2; }
+
+  .slide-media{
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+  .slide-media img{
+    position: absolute;
+    inset: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    transform: scale(1.12);
+    transition: transform 8s linear;
+  }
+  .slide.active .slide-media img{ transform: scale(1); }
+
+  .slide-1 .slide-media{ background: radial-gradient(circle at 30% 20%, #23407a, #081120 70%); }
+  .slide-2 .slide-media{ background: radial-gradient(circle at 70% 30%, #4b2f7a, #081120 70%); }
+  .slide-3 .slide-media{ background: radial-gradient(circle at 50% 60%, #6a4b1e, #081120 70%); }
+
+  .slide-media::after{
+    content:'';
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(8,17,32,0.35) 0%, rgba(8,17,32,0.55) 55%, rgba(8,17,32,0.85) 100%);
+  }
+
+  .slide-content{
+    position: relative;
+    z-index: 3;
+    color: #fff;
+    max-width: 760px;
+  }
+  .slide-eyebrow{
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 20px;
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  .slide-title{
+    font-size: clamp(2.4rem, 5.4vw, 4.6rem);
+    margin-bottom: 20px;
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  .slide-sub{
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(1rem, 1.6vw, 1.3rem);
+    font-weight: 500;
+    color: rgba(255,255,255,0.82);
+    margin-bottom: 14px;
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  .slide-quote{
+    font-family: 'Clash Display', serif;
+    font-style: normal;
+    font-size: clamp(1.1rem, 1.8vw, 1.5rem);
+    font-weight: 500;
+    color: #fff;
+    margin-bottom: 30px;
+    opacity: 0;
+    transform: translateY(20px);
+    max-width: 600px;
+  }
+  .slide-cta{
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  .slide.active .slide-eyebrow{ transition: all 0.8s var(--ease) 0.3s; opacity:1; transform:none; }
+  .slide.active .slide-title{ transition: all 0.9s var(--ease) 0.45s; opacity:1; transform:none; }
+  .slide.active .slide-sub{ transition: all 0.9s var(--ease) 0.6s; opacity:1; transform:none; }
+  .slide.active .slide-quote{ transition: all 0.9s var(--ease) 0.72s; opacity:1; transform:none; }
+  .slide.active .slide-cta{ transition: all 0.9s var(--ease) 0.85s; opacity:1; transform:none; }
+
+  .pill-row{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 26px;
+  }
+  .pill{
+    font-family: 'Manrope', sans-serif;
+    font-weight: 600;
+    font-size: 0.85rem;
+    padding: 8px 18px;
+    border-radius: 100px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    backdrop-filter: blur(6px);
+  }
+
+  .hero-controls{
+    position: absolute;
+    bottom: 40px;
+    left: 0; right: 0;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+  }
+  .hero-dots{ display: flex; gap: 10px; }
+  .hero-dot{
+    width: 40px; height: 4px;
+    border-radius: 4px;
+    background: rgba(255,255,255,0.3);
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-dot.active{ background: rgba(255,255,255,0.3); }
+  .hero-dot i{
+    position: absolute; inset: 0;
+    background: var(--gold);
+    transform-origin: left;
+    transform: scaleX(0);
+  }
+  .hero-dot.active i{ animation: fillDot 6s linear forwards; }
+  @keyframes fillDot{ to { transform: scaleX(1); } }
+
+  .hero-arrows{ display: flex; gap: 10px; }
+  .arrow-btn{
+    width: 42px; height: 42px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.3);
+    color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    transition: all 0.3s var(--ease);
+  }
+  .arrow-btn:hover{ background: rgba(255,255,255,0.15); transform: scale(1.08); }
+
+  .scroll-cue{
+    position: absolute;
+    bottom: 40px; right: clamp(20px,5vw,64px);
+    z-index: 5;
+    color: rgba(255,255,255,0.7);
+    font-family: 'Manrope', sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    writing-mode: vertical-rl;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .scroll-cue .line{ width: 1px; height: 40px; background: rgba(255,255,255,0.4); position: relative; overflow: hidden; }
+  .scroll-cue .line::after{
+    content:''; position:absolute; top:-40px; left:0; width:100%; height: 40%;
+    background: var(--gold);
+    animation: scrollLine 2.2s ease-in-out infinite;
+  }
+  @keyframes scrollLine{ 0%{ top:-40%; } 100%{ top:100%; } }
+
+  /* ============ SECTIONS SHARED ============ */
+  section{ position: relative; }
+  .section-pad{ padding: clamp(80px,10vw,140px) 0; }
+  .section-head{
+    max-width: 720px;
+    margin-bottom: 60px;
+  }
+  .section-head h2{ font-size: clamp(2rem, 4vw, 3.2rem); margin: 18px 0 20px; }
+  .section-head p{
+    font-family: 'General Sans', sans-serif;
+    color: var(--muted);
+    font-size: 1.08rem;
+    line-height: 1.6;
+  }
+  .center{ text-align: center; margin-left: auto; margin-right: auto; }
+
+  .reveal{
+    opacity: 0;
+    transform: translateY(36px);
+    transition: opacity 0.8s var(--ease), transform 0.8s var(--ease);
+  }
+  .reveal.in-view{ opacity: 1; transform: translateY(0); }
+
+  /* ============ EXPLORE AFRICA — COUNTRY CARDS ============ */
+  .explore{ background: var(--bg); }
+  .country-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 26px;
+  }
+  .country-card{
+    position: relative;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    height: 440px;
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease);
+    isolation: isolate;
+  }
+  .country-card:hover{ transform: translateY(-10px); box-shadow: var(--shadow-hover); }
+  .country-card .cimg-wrap{
+    position: absolute; inset: 0;
+    z-index: 0;
+  }
+  .country-card .cimg-wrap img{
+    width: 100%; height: 100%; object-fit: cover;
+    transition: transform 0.7s var(--ease);
+  }
+  .country-card:hover .cimg-wrap img{ transform: scale(1.08); }
+  .country-card .cimg-wrap.img-fallback{
+    background: linear-gradient(150deg, var(--accent-a, var(--primary)), var(--accent-b, var(--secondary)));
+  }
+  .country-card .cimg-wrap.img-fallback img{ display: none; }
+
+  .country-card::after{
+    content:'';
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(8,17,32,0) 30%, rgba(8,17,32,0.55) 68%, rgba(8,17,32,0.9) 100%);
+    z-index: 1;
+  }
+  .country-flag{
+    position: absolute; top: 22px; left: 24px;
+    z-index: 2;
+    font-size: 1.6rem;
+    background: rgba(255,255,255,0.85);
+    width: 46px; height: 46px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 8px 20px -8px rgba(0,0,0,0.3);
+  }
+  .country-body{
+    position: relative; z-index: 2;
+    padding: 24px 26px;
+    color: #fff;
+    align-self: flex-end;
+    margin-top: auto;
+    width: 100%;
+  }
+  .country-card .cc-flex{
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column;
+    z-index: 2;
+  }
+  .country-highlight{
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 8px;
+  }
+  .country-name{
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+  }
+  .country-quote{
+    font-family: 'Clash Display', serif;
+    font-size: 0.98rem;
+    font-weight: 500;
+    color: rgba(255,255,255,0.92);
+    margin-bottom: 10px;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: all 0.5s var(--ease);
+  }
+  .country-desc{
+    font-family: 'General Sans', sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: rgba(255,255,255,0.82);
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: all 0.5s var(--ease) 0.05s;
+  }
+  .country-card:hover .country-quote{ max-height: 60px; opacity: 1; margin-bottom: 12px; }
+  .country-card:hover .country-desc{ max-height: 160px; opacity: 1; margin-bottom: 16px; }
+  .country-cta{
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    font-size: 0.85rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #fff;
+    width: fit-content;
+    padding-bottom: 2px;
+    border-bottom: 1.5px solid var(--gold);
+  }
+  .country-cta svg{ transition: transform 0.3s var(--ease); }
+  .country-card:hover .country-cta svg{ transform: translateX(4px); }
+
+  .country-card.tall{ grid-row: span 1; }
+
+  /* ============ LUXURY EXPERIENCES ============ */
+  .luxury{ background: var(--bg-alt); }
+  .lux-grid{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+  }
+  .lux-card{
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(14px);
+    border-radius: var(--radius-md);
+    padding: 34px 24px;
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease);
+    text-align: center;
+  }
+  .lux-card:hover{ transform: translateY(-8px) scale(1.02); box-shadow: var(--shadow-hover); }
+  .lux-icon{
+    width: 58px; height: 58px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary-soft), var(--secondary-soft));
+    display: flex; align-items: center; justify-content: center;
+    color: var(--primary);
+  }
+  .lux-card h3{ font-size: 1.15rem; margin-bottom: 8px; }
+  .lux-card p{ font-size: 0.85rem; color: var(--muted); line-height: 1.5; }
+
+  .lux-quote{
+    margin-top: 60px;
+    text-align: center;
+    font-family: 'Clash Display', serif;
+    font-size: clamp(1.3rem, 2.4vw, 2rem);
+    font-weight: 500;
+    max-width: 760px;
+    margin-left: auto; margin-right: auto;
+    color: var(--ink);
+    position: relative;
+  }
+  .lux-quote::before{
+    content: '"';
+    font-size: 4rem;
+    color: var(--gold);
+    font-family: 'Clash Display', serif;
+    display: block;
+    line-height: 0.5;
+    margin-bottom: 20px;
+  }
+
+  /* ============ INVEST IN AFRICA ============ */
+  .invest{
+    background: var(--ink);
+    color: #fff;
+    overflow: hidden;
+  }
+  .invest .aurora span{ opacity: 0.25; }
+  .invest .section-head p{ color: rgba(255,255,255,0.65); }
+  .invest .eyebrow{ color: var(--gold); }
+  .invest .eyebrow::before{ background: var(--gold); }
+  .invest-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    position: relative;
+    z-index: 2;
+  }
+  .invest-card{
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.14);
+    backdrop-filter: blur(14px);
+    border-radius: var(--radius-md);
+    padding: 32px 26px;
+    transition: all 0.4s var(--ease);
+  }
+  .invest-card:hover{
+    background: rgba(255,255,255,0.1);
+    transform: translateY(-8px);
+    border-color: var(--gold);
+  }
+  .invest-icon{
+    width: 52px; height: 52px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, var(--gold), #eab654);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--ink);
+    margin-bottom: 22px;
+  }
+  .invest-card h3{ font-size: 1.2rem; margin-bottom: 10px; color: #fff; }
+  .invest-card p{ font-size: 0.88rem; color: rgba(255,255,255,0.6); line-height: 1.55; }
+
+  .invest-cta{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    position: relative; z-index: 2;
+  }
+
+  /* ============ FOOTER ============ */
+  footer{
+    background: var(--ink);
+    color: rgba(255,255,255,0.6);
+    padding: 60px 0 30px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+  }
+  .footer-top{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+  .footer-brand .logo{ color: #fff; }
+  .footer-brand p{ margin-top: 14px; max-width: 320px; font-size: 0.9rem; line-height: 1.6; }
+  .footer-cols{ display: flex; gap: 60px; flex-wrap: wrap; }
+  .footer-col h4{
+    font-family: 'Manrope', sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #fff;
+    margin-bottom: 16px;
+  }
+  .footer-col a{
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+    transition: color 0.25s;
+  }
+  .footer-col a:hover{ color: var(--gold); }
+  .footer-bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 24px;
+    font-size: 0.82rem;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  .social-row{ display: flex; gap: 14px; }
+  .social-row a{
+    width: 38px; height: 38px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.15);
+    display: flex; align-items: center; justify-content: center;
+    transition: all 0.3s var(--ease);
+  }
+  .social-row a:hover{ background: var(--gold); color: var(--ink); border-color: var(--gold); }
+
+  /* ============ RESPONSIVE ============ */
+  @media (max-width: 1024px){
+    .nav-links{ display: none; }
+    .burger{ display: flex; }
+    .mobile-panel{ display: block; }
+    .country-grid{ grid-template-columns: repeat(2,1fr); }
+    .lux-grid{ grid-template-columns: repeat(3,1fr); }
+    .invest-grid{ grid-template-columns: repeat(2,1fr); }
+  }
+  @media (max-width: 640px){
+    .country-grid{ grid-template-columns: 1fr; }
+    .lux-grid{ grid-template-columns: repeat(2,1fr); }
+    .invest-grid{ grid-template-columns: 1fr; }
+    .nav-actions .btn-primary span.full{ display:none; }
+    .scroll-cue{ display: none; }
+    .country-card{ height: 400px; }
+    .footer-top{ flex-direction: column; }
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#home" class="logo">Across<span>Africa</span></a>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#explore">Explore Africa</a>
+      <a href="#experiences">Experiences</a>
+      <a href="#invest">Invest</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <a href="#contact" class="btn btn-primary"><span class="full">Reserve Your Seat</span></a>
+      <button class="burger" id="burger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-panel">
+    <a href="#home">Home</a>
+    <a href="#explore">Explore Africa</a>
+    <a href="#experiences">Experiences</a>
+    <a href="#invest">Invest</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- ============ HERO SLIDER ============ -->
+<section class="hero" id="home">
+
+  <div class="slide slide-1 active" data-slide="0">
+    <div class="slide-media">
+      <img src="images/hero-serengeti.jpg" alt="" onerror="this.style.display='none'">
+    </div>
+    <div class="container">
+      <div class="slide-content">
+        <div class="pill-row">
+          <span class="pill">🇷🇼 Rwanda</span>
+          <span class="pill">🇰🇪 Kenya</span>
+          <span class="pill">🇹🇿 Tanzania</span>
+          <span class="pill">🇳🇬 Nigeria</span>
+        </div>
+        <div class="slide-eyebrow">December Across Africa 2026</div>
+        <h1 class="slide-title">Four Countries. Fourteen Days.<br>One Extraordinary Journey.</h1>
+        <p class="slide-quote">Experience the heartbeat of Africa in one unforgettable adventure.</p>
+        <div class="slide-cta">
+          <a href="#contact" class="btn btn-gold">Reserve Your Seat</a>
+          <a href="#explore" class="btn btn-outline-light">See the Route</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="slide slide-2" data-slide="1">
+    <div class="slide-media">
+      <img src="images/hero-luxury.jpg" alt="" onerror="this.style.display='none'">
+    </div>
+    <div class="container">
+      <div class="slide-content">
+        <div class="slide-eyebrow">Luxury African Experiences</div>
+        <h1 class="slide-title">Safari. Culture. Business.<br>Cuisine. Adventure.</h1>
+        <p class="slide-quote">Africa isn't one destination. It's a thousand unforgettable stories.</p>
+        <div class="slide-cta">
+          <a href="#experiences" class="btn btn-gold">Explore Experiences</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="slide slide-3" data-slide="2">
+    <div class="slide-media">
+      <img src="images/hero-invest.jpg" alt="" onerror="this.style.display='none'">
+    </div>
+    <div class="container">
+      <div class="slide-content">
+        <div class="slide-eyebrow">Invest in Africa</div>
+        <h1 class="slide-title">Discover the continent where<br>tomorrow's opportunities<br>are being built today.</h1>
+        <p class="slide-sub">Explore business. Property. Investment. Relocation.</p>
+        <div class="slide-cta">
+          <a href="#invest" class="btn btn-gold">Explore Business</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-controls">
+    <button class="arrow-btn" id="prevSlide" aria-label="Previous slide">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    <div class="hero-dots" id="heroDots"></div>
+    <button class="arrow-btn" id="nextSlide" aria-label="Next slide">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+  </div>
+
+  <div class="scroll-cue"><span>Scroll</span><span class="line"></span></div>
+</section>
+
+<!-- ============ EXPLORE AFRICA ============ -->
+<section class="explore section-pad" id="explore">
+  <div class="aurora"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+  <div class="container" style="position:relative; z-index:2;">
+    <div class="section-head reveal">
+      <span class="eyebrow">Discover the Continent</span>
+      <h2>Every country is a different story.<br>Every story is worth telling.</h2>
+      <p>Choose your next African destination.</p>
+    </div>
+
+    <div class="country-grid">
+
+      <div class="country-card reveal" style="--accent-a:#5B8CFF; --accent-b:#8B5CF6;">
+        <div class="cc-flex">
+          <div class="cimg-wrap"><img src="images/rwanda.jpg" alt="Rwanda" onerror="this.parentElement.classList.add('img-fallback')"></div>
+          <div class="country-flag">🇷🇼</div>
+          <div class="country-body" style="margin-top:auto;">
+            <div class="country-highlight">Volcanoes National Park</div>
+            <h3 class="country-name">Rwanda — Land of a Thousand Hills</h3>
+            <p class="country-quote">Where the mist never fully lifts — and neither does the memory.</p>
+            <p class="country-desc">Trek through cloud forest to meet mountain gorillas face to face. Rwanda is not a destination. It is a reckoning — with nature, with history, with yourself.</p>
+            <a href="#contact" class="country-cta">Explore Rwanda <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="country-card reveal" style="--accent-a:#8B5CF6; --accent-b:#F4C76B;">
+        <div class="cc-flex">
+          <div class="cimg-wrap"><img src="images/kenya.jpg" alt="Kenya" onerror="this.parentElement.classList.add('img-fallback')"></div>
+          <div class="country-flag">🇰🇪</div>
+          <div class="country-body">
+            <div class="country-highlight">Maasai Mara National Reserve</div>
+            <h3 class="country-name">Kenya — Where the Earth Still Breathes</h3>
+            <p class="country-quote">Two million wildebeest cannot be wrong.</p>
+            <p class="country-desc">The Great Migration. The savannah at golden hour. A Maasai warrior standing still against the wind. Kenya is primal. Kenya is alive.</p>
+            <a href="#contact" class="country-cta">Explore Kenya <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="country-card reveal" style="--accent-a:#F4C76B; --accent-b:#5B8CFF;">
+        <div class="cc-flex">
+          <div class="cimg-wrap"><img src="images/tanzania.jpg" alt="Tanzania" onerror="this.parentElement.classList.add('img-fallback')"></div>
+          <div class="country-flag">🇹🇿</div>
+          <div class="country-body">
+            <div class="country-highlight">Serengeti & Zanzibar Archipelago</div>
+            <h3 class="country-name">Tanzania — Giants Roam, Islands Dream</h3>
+            <p class="country-quote">From the roof of Africa to the edge of the Indian Ocean — all in one breath.</p>
+            <p class="country-desc">Stand on the crater rim of Ngorongoro, watch elephants move like slow thunder, then lose yourself in the spice-scented streets of Stone Town.</p>
+            <a href="#contact" class="country-cta">Explore Tanzania <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="country-card reveal" style="--accent-a:#5B8CFF; --accent-b:#F4C76B;">
+        <div class="cc-flex">
+          <div class="cimg-wrap"><img src="images/nigeria.jpg" alt="Nigeria" onerror="this.parentElement.classList.add('img-fallback')"></div>
+          <div class="country-flag">🇳🇬</div>
+          <div class="country-body">
+            <div class="country-highlight">Calabar Carnival & Lagos Waterfront</div>
+            <h3 class="country-name">Nigeria — The Heartbeat of Africa</h3>
+            <p class="country-quote">The loudest silence in Africa is the moment before Lagos speaks.</p>
+            <p class="country-desc">Two hundred million stories, one irresistible energy — from the colour of Calabar Carnival to the electric pulse of Lagos at New Year's Eve.</p>
+            <a href="#contact" class="country-cta">Explore Nigeria <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="country-card reveal" style="--accent-a:#8B5CF6; --accent-b:#5B8CFF;">
+        <div class="cc-flex">
+          <div class="cimg-wrap"><img src="images/ghana.jpg" alt="Ghana" onerror="this.parentElement.classList.add('img-fallback')"></div>
+          <div class="country-flag">🇬🇭</div>
+          <div class="country-body">
+            <div class="country-highlight">Cape Coast Castle & Kakum National Park</div>
+            <h3 class="country-name">Ghana — Gateway of the Ancestors</h3>
+            <p class="country-quote">Some journeys are not about where you're going. They're about where you came from.</p>
+            <p class="country-desc">Walk the same shores where history turned, then climb the canopy walk at Kakum — 30 metres above the forest floor.</p>
+            <a href="#contact" class="country-cta">Explore Ghana <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="country-card reveal" style="--accent-a:#F4C76B; --accent-b:#8B5CF6;">
+        <div class="cc-flex">
+          <div class="cimg-wrap"><img src="images/south-africa.jpg" alt="South Africa" onerror="this.parentElement.classList.add('img-fallback')"></div>
+          <div class="country-flag">🇿🇦</div>
+          <div class="country-body">
+            <div class="country-highlight">Cape Town & Kruger National Park</div>
+            <h3 class="country-name">South Africa — Rainbow at the Edge</h3>
+            <p class="country-quote">Two oceans meet here. So do two worlds.</p>
+            <p class="country-desc">Table Mountain rising through cloud, penguins on Boulders Beach, the Big Five at dusk, and the golden winelands of Stellenbosch.</p>
+            <a href="#contact" class="country-cta">Explore South Africa <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="country-card reveal" style="--accent-a:#5B8CFF; --accent-b:#8B5CF6;">
+        <div class="cc-flex">
+          <div class="cimg-wrap"><img src="images/zambia.jpg" alt="Zambia" onerror="this.parentElement.classList.add('img-fallback')"></div>
+          <div class="country-flag">🇿🇲</div>
+          <div class="country-body">
+            <div class="country-highlight">Victoria Falls (Mosi-oa-Tunya)</div>
+            <h3 class="country-name">Zambia — The Real Africa, Unfiltered</h3>
+            <p class="country-quote">The smoke that thunders. You will hear it before you see it.</p>
+            <p class="country-desc">Walk the knife edge bridge, swim in the Devil's Pool, let the spray drench you. Africa at her most raw, most generous.</p>
+            <a href="#contact" class="country-cta">Explore Zambia <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="country-card reveal" style="--accent-a:#8B5CF6; --accent-b:#F4C76B;">
+        <div class="cc-flex">
+          <div class="cimg-wrap"><img src="images/gambia.jpg" alt="The Gambia" onerror="this.parentElement.classList.add('img-fallback')"></div>
+          <div class="country-flag">🇬🇲</div>
+          <div class="country-body">
+            <div class="country-highlight">Kachikally Crocodile Pool & River Gambia NP</div>
+            <h3 class="country-name">The Gambia — Africa in Miniature</h3>
+            <p class="country-quote">Small country. Infinite soul.</p>
+            <p class="country-desc">The Gambia River cuts through lush forest like a silver thread — chimpanzees, sacred crocodile pools, and a people so warm, so unhurried.</p>
+            <a href="#contact" class="country-cta">Explore The Gambia <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="country-card reveal" style="--accent-a:#F4C76B; --accent-b:#5B8CFF;">
+        <div class="cc-flex">
+          <div class="cimg-wrap"><img src="images/cameroon.jpg" alt="Cameroon" onerror="this.parentElement.classList.add('img-fallback')"></div>
+          <div class="country-flag">🇨🇲</div>
+          <div class="country-body">
+            <div class="country-highlight">Mount Cameroon & Waza National Park</div>
+            <h3 class="country-name">Cameroon — Africa in One Country</h3>
+            <p class="country-quote">They say Cameroon is Africa in miniature. They are not wrong.</p>
+            <p class="country-desc">An active volcano you can climb, rainforests harbouring lowland gorillas, Sahel landscapes and Atlantic coastline — all within one border.</p>
+            <a href="#contact" class="country-cta">Explore Cameroon <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="country-card reveal" style="--accent-a:#5B8CFF; --accent-b:#F4C76B;">
+        <div class="cc-flex">
+          <div class="cimg-wrap"><img src="images/botswana.jpg" alt="Botswana" onerror="this.parentElement.classList.add('img-fallback')"></div>
+          <div class="country-flag">🇧🇼</div>
+          <div class="country-body">
+            <div class="country-highlight">Okavango Delta & Chobe National Park</div>
+            <h3 class="country-name">Botswana — Silence Is a Luxury Here</h3>
+            <p class="country-quote">The world's largest inland delta. And almost no one there.</p>
+            <p class="country-desc">The Okavango floods each year in an ancient miracle. Mokoro canoes, elephant crossings, lions drinking at dusk — true, uninterrupted wilderness.</p>
+            <a href="#contact" class="country-cta">Explore Botswana <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ LUXURY EXPERIENCES ============ -->
+<section class="luxury section-pad" id="experiences">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Curated for the Discerning Traveler</span>
+      <h2>Luxury African Experiences</h2>
+    </div>
+
+    <div class="lux-grid">
+      <div class="lux-card reveal">
+        <div class="lux-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="8" cy="12" r="4"/><circle cx="16" cy="12" r="4"/><path d="M12 12h0M4 12H2M22 12h-2"/></svg></div>
+        <h3>Safari</h3>
+        <p>Big Five encounters across the continent's most storied reserves.</p>
+      </div>
+      <div class="lux-card reveal">
+        <div class="lux-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10c0-3 2-6 8-6s8 3 8 6-3 4-8 4-8-1-8-4z"/><path d="M6 14c0 3 2 6 6 6s6-3 6-6"/></svg></div>
+        <h3>Culture</h3>
+        <p>Living heritage, ancestral sites, and stories passed through generations.</p>
+      </div>
+      <div class="lux-card reveal">
+        <div class="lux-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M8 8V6a2 2 0 012-2h4a2 2 0 012 2v2"/></svg></div>
+        <h3>Business</h3>
+        <p>Africa's emerging markets, gateway cities, and boardrooms of tomorrow.</p>
+      </div>
+      <div class="lux-card reveal">
+        <div class="lux-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3v7a3 3 0 006 0V3M9 10v11M18 3c-2 2-2 5-2 7 0 2 1 3 2 3s2-1 2-3c0-2 0-5-2-7z"/></svg></div>
+        <h3>Cuisine</h3>
+        <p>Spice routes, coastal flavors, and dishes rooted in every landscape.</p>
+      </div>
+      <div class="lux-card reveal">
+        <div class="lux-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 20l6-12 4 7 3-5 5 10H3z"/></svg></div>
+        <h3>Adventure</h3>
+        <p>Waterfalls, deltas, and canopies that reward those who go further.</p>
+      </div>
+    </div>
+
+    <p class="lux-quote reveal">Africa isn't one destination. It's a thousand unforgettable stories.</p>
+  </div>
+</section>
+
+<!-- ============ INVEST IN AFRICA ============ -->
+<section class="invest section-pad" id="invest">
+  <div class="aurora"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+  <div class="container" style="position:relative; z-index:2;">
+    <div class="section-head center reveal">
+      <span class="eyebrow">A Continent on the Rise</span>
+      <h2>Invest in Africa</h2>
+      <p>Discover the continent where tomorrow's opportunities are being built today.</p>
+    </div>
+
+    <div class="invest-grid">
+      <div class="invest-card reveal">
+        <div class="invest-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M8 8V6a2 2 0 012-2h4a2 2 0 012 2v2"/></svg></div>
+        <h3>Business</h3>
+        <p>Enter fast-growing markets with local expertise and trusted guidance.</p>
+      </div>
+      <div class="invest-card reveal">
+        <div class="invest-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg></div>
+        <h3>Property</h3>
+        <p>Prime real estate across cities and coastlines shaping Africa's skyline.</p>
+      </div>
+      <div class="invest-card reveal">
+        <div class="invest-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l6-6 4 4 8-8M21 7v6M21 7h-6"/></svg></div>
+        <h3>Investment</h3>
+        <p>Diversify into a continent projected to lead the next decade of growth.</p>
+      </div>
+      <div class="invest-card reveal">
+        <div class="invest-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.5-7-11a7 7 0 0114 0c0 4.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+        <h3>Relocation</h3>
+        <p>Plan a move with clarity — visas, residency, and settling in done right.</p>
+      </div>
+    </div>
+
+    <div class="invest-cta reveal">
+      <a href="#contact" class="btn btn-gold">Start Your Investment Journey</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer id="contact">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#home" class="logo">Across<span style="color:var(--gold)">Africa</span></a>
+        <p>Curated journeys, luxury experiences, and investment gateways across the African continent.</p>
+        <div class="social-row" style="margin-top:20px;">
+          <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+          <a href="#" aria-label="X"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4l16 16M20 4L4 20"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="#explore">Destinations</a>
+          <a href="#experiences">Experiences</a>
+          <a href="#invest">Invest</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#about">About Us</a>
+          <a href="#contact">Contact</a>
+          <a href="#">Careers</a>
+        </div>
+        <div class="footer-col">
+          <h4>Get in Touch</h4>
+          <a href="mailto:hello@acrossafrica.travel">hello@acrossafrica.travel</a>
+          <a href="tel:+2340000000000">+234 000 000 0000</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Across Africa. All rights reserved.</span>
+      <span>Designed for the modern African journey.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ---------- Nav scroll + mobile toggle ----------
+  const nav = document.getElementById('nav');
+  const burger = document.getElementById('burger');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 40);
+  });
+  burger.addEventListener('click', () => nav.classList.toggle('open'));
+  document.querySelectorAll('.mobile-panel a, .nav-links a').forEach(a=>{
+    a.addEventListener('click', ()=> nav.classList.remove('open'));
+  });
+
+  // ---------- Hero slider ----------
+  const slides = document.querySelectorAll('.slide');
+  const dotsWrap = document.getElementById('heroDots');
+  let current = 0;
+  let timer;
+
+  slides.forEach((_, i) => {
+    const dot = document.createElement('button');
+    dot.className = 'hero-dot' + (i === 0 ? ' active' : '');
+    dot.innerHTML = '<i></i>';
+    dot.addEventListener('click', () => goToSlide(i));
+    dotsWrap.appendChild(dot);
+  });
+  const dots = dotsWrap.querySelectorAll('.hero-dot');
+
+  function goToSlide(i){
+    slides[current].classList.remove('active');
+    dots[current].classList.remove('active');
+    current = (i + slides.length) % slides.length;
+    slides[current].classList.add('active');
+    dots[current].classList.add('active');
+    resetTimer();
+  }
+  function nextSlide(){ goToSlide(current + 1); }
+  function prevSlide(){ goToSlide(current - 1); }
+  function resetTimer(){
+    clearInterval(timer);
+    timer = setInterval(nextSlide, 6000);
+  }
+  document.getElementById('nextSlide').addEventListener('click', nextSlide);
+  document.getElementById('prevSlide').addEventListener('click', prevSlide);
+  resetTimer();
+
+  // ---------- Scroll reveal ----------
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, idx) => {
+      if (entry.isIntersecting){
+        setTimeout(()=> entry.target.classList.add('in-view'), (idx % 6) * 80);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // ---------- Subtle card tilt ----------
+  const tiltEls = document.querySelectorAll('.country-card, .lux-card, .invest-card');
+  tiltEls.forEach(card => {
+    card.addEventListener('mousemove', (e) => {
+      const r = card.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5;
+      const y = (e.clientY - r.top) / r.height - 0.5;
+      card.style.transform = `translateY(-6px) rotateX(${(-y*4).toFixed(2)}deg) rotateY(${(x*4).toFixed(2)}deg)`;
+    });
+    card.addEventListener('mouseleave', () => { card.style.transform = ''; });
+  });
+</script>
+
+</body>
+</html>
